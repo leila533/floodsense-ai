@@ -14,3 +14,10 @@ node_modules/
 *.log
 
 *.pkl
+
+backup_antes_verificacao/
+codigo_teste/
+__pycache__/
+node_modules/
+.venv/
+*.log
