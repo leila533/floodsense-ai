@@ -8,7 +8,7 @@ try:
 except ImportError:
     pass
 
-MODO_TESTE = True       # True = teste do aviso (limite 30 s). Trocar para False no uso normal.
+MODO_TESTE = False       # True = teste do aviso (limite 30 s). Trocar para False no uso normal.
 
 DB = "https://floodsense-ai-7a6b9-default-rtdb.firebaseio.com"
 HIST = "/sensor_history_treinamento/FS-001"
